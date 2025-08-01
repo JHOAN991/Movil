@@ -1,0 +1,9 @@
+# Si no tienes .gitignore, crea uno con este comando (para Python)
+echo "venv/
+.env/
+*.pyc
+__pycache__/
+*.swp
+.DS_Store
+*.egg-info/
+.ipynb_checkpoints/" > .gitignore
